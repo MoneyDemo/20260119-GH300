@@ -1,0 +1,17 @@
+[run]
+source = .
+omit = 
+    */tests/*
+    */test_*.py
+    */venv/*
+    */.venv/*
+    */env/*
+    */__pycache__/*
+
+[report]
+precision = 2
+show_missing = True
+skip_covered = False
+
+[html]
+directory = htmlcov

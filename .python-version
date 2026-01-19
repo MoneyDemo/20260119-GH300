@@ -1,0 +1,7 @@
+# 使用 uv 快速安裝 pytest 和測試工具
+
+# 安裝開發依賴
+uv pip install -e ".[dev]"
+
+# 或直接安裝測試套件
+# uv pip install pytest pytest-cov pytest-html
